@@ -6,5 +6,6 @@ namespace PracticaGitHub01
 {
     internal class Categoria
     {
+        public int Id { get; set; }
     }
 }

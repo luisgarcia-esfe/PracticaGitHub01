@@ -6,5 +6,7 @@ namespace PracticaGitHub01
 {
     internal class Producto
     {
+        public int Id { get; set; }
+        public int CategoriaId { get; set; }
     }
 }
